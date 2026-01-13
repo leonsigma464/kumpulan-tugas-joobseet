@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CyberQuest - Game Masa Depan</title>
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+    <!-- Custom CSS -->
+    <style>
+        .hero-section {
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80') no-repeat center center/cover;
+            height: 100vh;
+            display: flex;
+            align-items: center;
+            color: white;
+        }
+        
+        .section-padding {
+            padding: 100px 0;
+        }
+        
+        .game-card {
+            transition: transform 0.3s;
+            border: none;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+        
+        .game-card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .about-img {
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .navbar {
+            background-color: rgba(17, 23, 41, 0.95) !important;
+            backdrop-filter: blur(10px);
+        }
+        
+        .btn-primary {
+            background-color: #6c5ce7;
+            border-color: #6c5ce7;
+        }
+        
+        .btn-primary:hover {
+            background-color: #5649c9;
+            border-color: #5649c9;
+        }
+        
+        .bg-dark-custom {
+            background-color: #111729;
+        }
+        
+        .text-accent {
+            color: #6c5ce7;
+        }
+        
+        .social-icon {
+            font-size: 1.5rem;
+            margin-right: 15px;
+            color: white;
+            transition: color 0.3s;
+        }
+        
+        .social-icon:hover {
+            color: #6c5ce7;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="#">
+                <i class="bi bi-controller me-2"></i>CyberQuest
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row justify-content-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="display-2 fw-bold mb-4">MASUKI DUNIA CYBERQUEST</h1>
+                    <p class="lead mb-4">Jelajahi dunia virtual yang penuh misteri dan tantangan epik. Bergabunglah dengan jutaan pemain lainnya dalam petualangan tak terlupakan.</p>
+                    <a href="#about" class="btn btn-primary btn-lg px-5 py-3">Learn More <i class="bi bi-arrow-right ms-2"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section-padding">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-5 mb-lg-0">
+                    <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" alt="About CyberQuest" class="img-fluid about-img">
+                </div>
+                <div class="col-lg-6">
+                    <h2 class="fw-bold mb-4">Tentang <span class="text-accent">CyberQuest</span></h2>
+                    <p class="lead mb-4">CyberQuest adalah game RPG futuristik yang membawa Anda ke dalam dunia virtual penuh dengan petualangan menakjubkan.</p>
+                    <p>Dikembangkan oleh tim berpengalaman selama 5 tahun, CyberQuest menawarkan pengalaman gaming yang belum pernah ada sebelumnya. Dengan grafis memukau dan gameplay yang imersif, Anda akan terhanyut dalam cerita yang penuh twist dan kejutan.</p>
+                    <p>Bergabunglah dengan salah satu dari tiga faksi yang bersaing untuk menguasai dunia CyberQuest. Kumpulkan sumber daya, tingkatkan skill karakter Anda, dan hadapi musuh-musuh tangguh dalam pertempuran epik.</p>
+                    <div class="mt-4">
+                        <a href="#" class="btn btn-outline-primary me-2"><i class="bi bi-windows me-2"></i>PC</a>
+                        <a href="#" class="btn btn-outline-primary me-2"><i class="bi bi-playstation me-2"></i>PlayStation</a>
+                        <a href="#" class="btn btn-outline-primary me-2"><i class="bi bi-xbox me-2"></i>Xbox</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding bg-light">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold">Fitur <span class="text-accent">Unggulan</span></h2>
+                    <p class="lead">Temukan semua fitur menakjubkan yang membuat CyberQuest berbeda dari game lainnya</p>
+                </div>
+            </div>
+            <div class="row">
+                <!-- Card 1 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card game-card h-100">
+                        <img src="https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="card-img-top" alt="Open World">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Dunia Terbuka Luas</h5>
+                            <p class="card-text">Jelajahi dunia virtual yang luas dengan berbagai biome unik, kota-kota futuristik, dan dungeon misterius yang menunggu untuk ditemukan.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card game-card h-100">
+                        <img src="https://images.unsplash.com/photo-1534423861386-85a16f5d13fd?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="card-img-top" alt="Multiplayer">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Multiplayer Epik</h5>
+                            <p class="card-text">Bermainlah dengan teman-teman atau pemain dari seluruh dunia dalam pertempuran PvP yang menegangkan atau kerjasama menyelesaikan raid boss.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div class="col-md-4 mb-4">
+                    <div class="card game-card h-100">
+                        <img src="https://images.unsplash.com/photo-1552820728-8b83bb6b773f?ixlib=rb-4.0.3&ixid=MnwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8&auto=format&fit=crop&w=1170&q=80" class="card-img-top" alt="Character Customization">
+                        <div class="card-body">
+                            <h5 class="card-title fw-bold">Kustomisasi Karakter</h5>
+                            <p class="card-text">Ciptakan karakter unik dengan sistem kustomisasi mendetail. Pilih dari ratusan kombinasi penampilan, skill, dan kemampuan khusus.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section-padding">
+        <div class="container">
+            <div class="row text-center mb-5">
+                <div class="col-lg-8 mx-auto">
+                    <h2 class="fw-bold">Hubungi <span class="text-accent">Kami</span></h2>
+                    <p class="lead">Punya pertanyaan tentang CyberQuest? Kirim pesan kepada tim kami!</p>
+                </div>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <form>
+                        <div class="mb-3">
+                            <label for="name" class="form-label">Nama Lengkap</label>
+                            <input type="text" class="form-control" id="name" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Alamat Email</label>
+                            <input type="email" class="form-control" id="email" required>
+                        </div>
+                        <div class="mb-3">
+                            <label for="message" class="form-label">Pesan</label>
+                            <textarea class="form-control" id="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg w-100">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-5 bg-dark-custom text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 CyberQuest. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    
+                    <a href="https://www.tiktok.com/@leonjohnson428?_r=1&_t=ZS-910HkmeM9PG" class="social-icon"><i class="bi bi-tiktok"></i></a>
+                    <a href="https://www.instagram.com/lxstleon_?igsh=b25zaXpwbWNoaHh3" class="social-icon"><i class="bi bi-instagram"></i></a>
+                   
+                    
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

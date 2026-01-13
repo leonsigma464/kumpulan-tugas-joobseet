@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Profil - Website Sekolah</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f5f9fc;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(to right, #1e90ff, #0077cc);
+            color: white;
+            padding: 1.5rem;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        nav {
+            background-color: #0077cc;
+            padding: 0.8rem;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style-type: none;
+            flex-wrap: wrap;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            padding: 8px 15px;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            background-color: #005599;
+        }
+        
+        main {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        
+        section {
+            background-color: white;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 25px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+        }
+        
+        h1, h2, h3 {
+            color: white;
+            margin-bottom: 18px;
+        }
+        
+        .profile-container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 20px;
+            margin: 25px 0;
+            text-align: center;
+        }
+        
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid #0077cc;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+        }
+        
+        .profile-info {
+            width: 100%;
+        }
+        
+        .profile-info h3 {
+            font-size: 1.5rem;
+            margin-bottom: 10px;
+            color: #005599;
+        }
+        
+        .profile-info p {
+            margin: 8px 0;
+            font-size: 1.05rem;
+        }
+        
+        .social-links {
+            margin-top: 20px;
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+        
+        .social-links a {
+            display: inline-block;
+            background-color: #0077cc;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        
+        .social-links a:hover {
+            background-color: #005599;
+            transform: translateY(-2px);
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+        
+        th, td {
+            padding: 14px;
+            text-align: left;
+        }
+        
+        th {
+            background-color: #0077cc;
+            color: white;
+        }
+        
+        tr:nth-child(even) {
+            background-color: #f2f8ff;
+        }
+        
+        ul {
+            margin: 15px 0;
+            padding-left: 25px;
+        }
+        
+        li {
+            margin: 10px 0;
+        }
+        
+        footer {
+            background-color: #0077cc;
+            color: white;
+            text-align: center;
+            padding: 1.5rem;
+            margin-top: 30px;
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: #0077cc;
+            color: white;
+            padding: 12px 25px;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 15px;
+            transition: background-color 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #005599;
+        }
+        
+        @media (min-width: 768px) {
+            .profile-container {
+                flex-direction: row;
+                align-items: flex-start;
+                text-align: left;
+            }
+            
+            .profile-info {
+                width: auto;
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Profil Pembuat Website</h1>
+        <p>Informasi Lengkap tentang Pembuat Website Sekolah</p>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="index.html">Beranda</a></li>
+            <li><a href="artikel 1.html">Artikel 1</a></li>
+            <li><a href="artikel 2.html">Artikel 2</a></li>
+            <li><a href="profil.html">Profil</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <section>
+            <h2>Profil Saya</h2>
+            <div class="profile-container">
+                <div>
+                    <img src="DSC_0460.JPG" alt="Muhammad Nur Ilyas" class="profile-img">
+                </div>
+                <div class="profile-info">
+                    <h3>Muhammad Nur Ilyas</h3>
+                    <p><strong>Kelas:</strong> XI PPLG 2</p>
+                    <p><strong>NIS:</strong> 2433890</p>
+                    <p><strong>Email:</strong> muhammadnurilyas464@gmail.com</p>
+                    <p><strong>Minat:</strong> Game, Badminton</p>
+                </div>
+            </div>
+            
+            <h3>Tentang Saya</h3>
+            <p>Saya adalah seorang pelajar yang antusias dengan <strong>teknologi pendidikan</strong> dan <em>pengembangan web</em>. Saya percaya bahwa teknologi dapat mentransformasi pendidikan menjadi lebih inklusif dan efektif. Saya memiliki minat dalam pengembangan web dan selalu bersemangat untuk mempelajari teknologi baru.</p>
+            
+            <h3>Pendidikan</h3>
+            <table>
+                <tr>
+                    <th>Tahun</th>
+                    <th>Jenjang</th>
+                    <th>Sekolah</th>
+                </tr>
+                <tr>
+                    <td>2024 - 2027</td>
+                    <td>SMK</td>
+                    <td>SMK Negeri 1 Sayung</td>
+                </tr>
+                <tr>
+                    <td>2020 - 2023</td>
+                    <td>MTS</td>
+                    <td>MTS Futuhiyyah Palebon</td>
+                </tr>
+                <tr>
+                    <td>2014 - 2020</td>
+                    <td>MI</td>
+                    <td>MI Futuhiyyah Palebon</td>
+                </tr>
+            </table>
+            
+            <h3>Keterampilan</h3>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript Dasar</li>
+                <li>Desain Web Responsif</li>
+                <li>Pengembangan Front-end</li>
+            </ul>
+            
+            <h3>Media Sosial</h3>
+            <div class="social-links">
+                <a href="https://www.tiktok.com/@leonjohnson428">tiktok</a>
+              <a href="https://www.instagram.com/yass_handsore?igsh=b25zaXpwbWNoaHh3">Instagram</a>
+            </div>
+            
+            <a href="index.html" class="btn">Kembali ke Beranda</a>
+        </section>
+    </main>
+    
+    <footer>
+        <p>&copy; 2025 Website Sekolah. Dibuat oleh Muhammad Nur Ilyas.</p>
+    </footer>
+</body>
+</html>

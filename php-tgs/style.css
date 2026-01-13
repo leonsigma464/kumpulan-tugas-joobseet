@@ -1,0 +1,50 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background: #0bedc8;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+table {
+    width: 100%;
+    background: white;
+}
+
+table th, table td {
+    padding: 10px;
+    text-align: left;
+}
+
+.btn, .btn-edit, .btn-delete {
+    padding: 6px 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    color: white;
+}
+
+.btn {
+    background: #2196f3;
+}
+
+.btn-edit {
+    background: orange;
+}
+
+.btn-delete {
+    background: red;
+}
+
+form {
+    background: white;
+    padding: 20px;
+    width: 400px;
+}
+
+input {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 10px;
+}
